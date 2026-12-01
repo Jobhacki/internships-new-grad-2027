@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>17,637</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>17,344</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-01 04:18 UTC</sub>
+<sub>Snapshot 2026-12-01 08:18 UTC</sub>
 
 </div>
 
@@ -50,20 +50,20 @@ Looking for internships or new grad roles while studying or after graduation? Th
 
 ## Open jobs
 
-**17,637 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 04:18 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
+**17,344 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 08:18 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| 2027 SAMI Intern – Adobe Sales Academy BDR | Adobe | 2 Locations |  | 2026-12-01 | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-SAMI-Intern---Adobe-Sales-Academy-BDR_R173029) |
+| Florida Panthers 2027 Summer Internship Program | thefloridapanthers | Sunrise, FL 33323 |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/thefloridapanthers/jobs/4732838006) |
 | 2027 Thermostructures Graduate Intern | aero | El Segundo, CA |  | 2026-12-01 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Graduate-Intern_R017322) |
 | 2027 Thermostructures Undergraduate Intern | aero | El Segundo, CA |  | 2026-12-01 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) |
-| Hardware Applications Engineering Intern, Physical AI – Summer 2027 | NVIDIA | US, CA, Santa Clara |  | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
-| Deep Learning Software Engineer, Inference and Model Optimization - New College... | NVIDIA | 2 Locations |  | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) |
-| Optical Package Test Engineer - New College Grad 2027 | NVIDIA | US, CA, Santa Clara |  | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525) |
 | 2027 Intern – Experience Design | Adobe | 2 Locations |  | 2026-12-01 | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804) |
 | Summer 2027 Legal Intern | compassion | USA - Global Ministry Center |  | 2026-12-01 | [Apply](https://compassion.wd5.myworkdayjobs.com/en-US/compassioncareers/job/USA---Global-Ministry-Center/Summer-2027-Legal-Intern_R8851) |
 | 2027 Data Engineer Grad Intern | aero | Colorado Springs, CO |  | 2026-12-01 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) |
 | Summer 2027 Intern - Product Solutions & Strategy: Financial Services | Salesforce | California - San Francisco |  | 2026-12-01 | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1) |
+| Construction Internship Summer 2027 | Hoar | Nashville, TN, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/hoar/job/o9L9Bfwo) |
 | Software Engineer Intern - Summer 2027 | Uber Freight | Chicago, IL 60607, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) |
 | Sales Development Rep Intern (Summer 2027) | Uber Freight | Chicago, IL 60607, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443920008) |
 | Intern/Co-op – Site/Civil Engineering (Spring 2027) | langanengineeringandenvironmentalservicesllc | Parsippany, NJ |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4526713009) |
@@ -112,6 +112,8 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Current Master's - Data Science Internship - Summer 2027 | Capital One | 8 Locations |  | 2026-11-30 | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1) |
 | Current PhD - Data Science Internship - Summer 2027 | Capital One | 8 Locations |  | 2026-11-30 | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1) |
 | Employee Benefits Intern - Summer 2027 | imafinancialgroup | Birmingham, AL |  | 2026-11-30 | [Apply](https://imacorp.com/careers/openings/5275193007?gh_jid=5275193007) |
+| QLI 2027 Summer Work Experience (Internship) | QLI | Omaha, NE |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695375) |
+| Adaptive Sports and Recreation (Summer 2027) Internship | QLI | Omaha, NE |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695385) |
 | 2027 New York 1L Chris Morvillo Scholarship | Clifford Chance | New York, New York, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/CliffordChance/744000164096739) |
 | 2027 Washington, DC 1L Chris Morvillo Scholarship | Clifford Chance | Washington, DC, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/CliffordChance/744000164096750) |
 | 2027 Houston 1L Summer Law Clerk and Chris Morvillo Scholarship | Clifford Chance | Houston, Texas, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/CliffordChance/744000164096809) |
@@ -128,6 +130,7 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Structural Engineering Co-op - Spring 2027 | WSP | Boston, MA, United States |  | 2026-11-25 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97957) |
 | News Intern (Spring 2027) | Sinclair | South Bend, IN, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17696) |
 | News Intern - Spring 2027 | Sinclair | Johnstown, PA, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17686) |
+| 2027 Summer Internship - Frontline Marketing Intern | duetti | New York, NY |  | 2026-11-25 | [Apply](https://jobs.lever.co/duetti/aa8990f5-37e5-4ccf-bbfa-e18427c881b8) |
 | Summer 2027 Positioning Systems Internship | pacificfusion | San Leandro, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4522155009) |
 | Software Engineering Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) |
 | Security and Compliance Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418229?gh_jid=8418229) |
@@ -162,8 +165,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Research Engineer Intern, Human-AI Systems (Summer 2027) | Aptima Inc. (All Jobs) | WOBURN, MA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641) |
 | Civil Engineering Intern (Summer 2027) | GeoEngineers, Inc. | Cary, NC |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4447310) |
 | Architectural Student Intern - Summer 2027 | EwingCole, Inc. | Philadelphia, PA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689446) |
-| Summer 2027 Internship - Logistics & Distribution | Bell & Evans | Fredericksburg, PA, US |  | 2026-11-24 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc043f0c-d219-42e0-b26f-21659ab74e5f&ccId=19000101_000001&jobId=580003&lang=en_US&source=CC2) |
-| Summer 2027 Internship - Transportation | Bell & Evans | Fredericksburg, PA, US |  | 2026-11-24 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc043f0c-d219-42e0-b26f-21659ab74e5f&ccId=19000101_000001&jobId=580006&lang=en_US&source=CC2) |
 | Applications Engineering Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-11-24 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11249) |
 | Geographic Information Systems Science Intern - Summer 2027 | WSP | Denver, CO, United States |  | 2026-11-24 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) |
 | Summer 2027 Intern-Marketing Operations | Blue Cross Blue Shield of Michigan | Detroit, MI, United States |  | 2026-11-24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15206) |
@@ -204,7 +205,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Summer 2027 Legal Intern | divergent | Torrance, California, United States |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5376576008) |
 | 2027 Summer Intern - Mechanical Engineering - 6436 | Shield AI | Dallas, TX, US | $35-75/hr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/shield/d5931c9e-b020-46f1-9344-9ea17768fad8) |
 | Summer Internship 2027 | Circle Logistics | Fort Wayne, IN, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017069146) |
-| Summer 2027 Laboratory Automation Intern, Advanced Robotics and Data Orchestrat... | astrazeneca | US - New Haven - CT |  | 2026-11-24 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---New-Haven---CT/Summer-2027-Laboratory-Automation-Intern--Advanced-Robotics-and-Data-Orchestration_R-264990) |
 <!-- JOBS_TABLE_END -->
 
 <details>
