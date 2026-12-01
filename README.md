@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>17,845</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>17,824</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-01 16:18 UTC</sub>
+<sub>Snapshot 2026-12-01 20:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,31 @@ Looking for internships or new grad roles while studying or after graduation? Th
 
 ## Open jobs
 
-**17,845 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 16:18 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
+**17,824 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 20:18 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| 2027 Summer Intern Private Wealth Management Multi-Manager Investment Platform... | cibc | Boston, MA |  | 2026-12-01 | [Apply](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143) |
+| 2027 Summer Intern Private Wealth Management Client Services Boston | cibc | Boston, MA |  | 2026-12-01 | [Apply](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management-Client-Services-Boston_2620153) |
+| 2027 Guide Program Spring Intern | awe | Bentonville, AR |  | 2026-12-01 | [Apply](https://awe.wd1.myworkdayjobs.com/en-US/art_and_wellness/job/Bentonville-AR/XMLNAME-2027-Guide-Program-Spring-Intern_JR2678) |
+| Supply Chain Intern (Summer 2027) | clarios | United States, Kentucky, Florence |  | 2026-12-01 | [Apply](https://clarios.wd5.myworkdayjobs.com/en-US/clarioscareers/job/United-States-Kentucky-Florence/Supply-Chain-Intern--Summer-2027-_WD51293) |
+| Data Internship (Spring 2027) | son | Lincoln, NE |  | 2026-12-01 | [Apply](https://son.wd108.myworkdayjobs.com/en-US/nebraskastatecareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1) |
+| Operation Manager Intern (Starting Summer 2027) Regional Distribution Center -... | Target | 4333 Power Way, Midlothian,TX 76065-8800 |  | 2026-12-01 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/4333-Power-Way-MidlothianTX-76065-8800/Operation-Manager-Intern--Starting-Summer-2027--Regional-Distribution-Center---Midlothian--TX_R0000450423-1) |
+| 2027 Intern - Product Manager, Adobe.com (AI Acquisition Growth) | Adobe | 2 Locations |  | 2026-12-01 | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408) |
+| Spring 2027: HR Operations & AI Intern | sharkninjaoperatingllc | Needham, MA, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006) |
+| Emerging Talent - Supply Chain Operations Intern 2027 | senrasystems | Cypress, California, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/senrasystems/jobs/5498008008) |
+| Software Engineer Intern (2027 Summer U.S.) | moloco | Menlo Park, California, United States; Seattle, Washington, United St... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
+| Machine Learning Engineer Intern (2027 Summer U.S.) | moloco | Menlo Park, California, United States; Seattle, Washington, United St... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
+| Intern, IT Infrastructure, Summer 2027 | lucidmotors | Newark, CA |  | 2026-12-01 | [Apply](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
+| Tax Intern - Summer 2027 | RR Donnelley | Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000164601602) |
+| 2027 Data Center Finance Intern - NYC | galaxydigitalservices | New York |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6275578004) |
+| Technology Operations Intern (Summer 2027) | formlabs | Somerville, MA |  | 2026-12-01 | [Apply](https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614) |
+| 2027 Summer Internship - Electrical Engineering | Mission Critical Group | Belle Chasse, Louisiana, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017164956) |
+| Atmospheric, Earth, & Energy Graduate Intern - Summer 2027 | LLNL | Livermore, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017161647) |
+| Atmospheric, Earth & Energy Undergraduate Intern - Summer 2027 | LLNL | Livermore, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017161656) |
+| Technical Program Management Intern (Summer 2027) | rivianvw.tech | Palo Alto, California | $38-51/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa) |
+| 2027 Optical Engineer Intern | Anduril Industries | Boulder, Colorado, United States; Waltham, Massachusetts, United Stat... |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
 | Boeing Summer 2027 Internship Program (Paid) – Information Digital Technology &... | boeing | 17 Locations |  | 2026-12-01 | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/intern/job/USA---Everett-WA/Boeing-Summer-2027-Internship-Program--Paid----Information-Digital-Technology---Security--IDT-S-_JR2026520791) |
 | Summer 2027 Upstream Intern, Viral Vector Product Development | astrazeneca | Cambridge MA – 100 Binney Street |  | 2026-12-01 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/Cambridge-MA--100-Binney-Street/Summer-2027-Upstream-Intern--Viral-Vector-Product-Development_R-265459) |
 | 2027 Corporate Intern - Wealth Management | associatedbank | 4 Locations |  | 2026-12-01 | [Apply](https://associatedbank.wd1.myworkdayjobs.com/en-US/external_careers/job/Milwaukee-815-Water/XMLNAME-2027-Corporate-Intern---Wealth-Management_JR106649) |
@@ -89,7 +109,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Summer 2027 Legal Intern | compassion | USA - Global Ministry Center |  | 2026-12-01 | [Apply](https://compassion.wd5.myworkdayjobs.com/en-US/compassioncareers/job/USA---Global-Ministry-Center/Summer-2027-Legal-Intern_R8851) |
 | 2027 Data Engineer Grad Intern | aero | Colorado Springs, CO |  | 2026-12-01 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) |
 | Summer 2027 Intern - Product Solutions & Strategy: Financial Services | Salesforce | California - San Francisco |  | 2026-12-01 | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1) |
-| PhD Data Scientist Intern (Summer 2027) | Zoox | Foster City, CA |  | 2026-11-30 | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) |
 | Stage hiver 2027- Environnement / 2027 Winter Internship - Environment (Mirabel... | Textron | Quebec, CA, US |  | 2026-11-30 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346496&lang=en) |
 | Software Platform Engineering Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) |
 | Software Engineering Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320) |
@@ -137,7 +156,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools | Bosch Group | Atlanta, GA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164350259) |
 | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | Bosch Group | Atlanta, GA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) |
 | Applied Science Software Engineering Intern, Summer 2027 | standinsurance | San Francisco | $40-50/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58) |
-| 2027 Business Systems Engineer Intern - AES | Anduril Industries | Costa Mesa, California, United States |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) |
 | Analyst, Summer 2027 (Internship) - 10 Weeks | bmo | 2 Locations |  | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/privileged/job/New-York-NY-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031554-3) |
 | Analyst, Summer 2027 (Internship) - 10 Weeks | bmo | 2 Locations |  | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/privileged/job/Chicago-IL-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031550-2) |
 | AI Intern, Summer 2027 (Internship) - 10 weeks | bmo | Chicago, IL, USA |  | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/privileged/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351) |
@@ -187,24 +205,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Safety Internship Program - North Carolina & Virginia Region 2026 – 2027 | walshgroup | 2 Locations |  | 2026-11-25 | [Apply](https://walshgroup.wd12.myworkdayjobs.com/en-US/walshgroup/job/NC_Asheville_219151/Safety-Internship-Program---North-Carolina---Virginia-Region-2026---2027_JR17220) |
 | Safety Internship Program - New Jersey Region 2026 – 2027 | walshgroup | NJ\_Little Falls\_825079 |  | 2026-11-25 | [Apply](https://walshgroup.wd12.myworkdayjobs.com/en-US/walshgroup/job/NJ_Little-Falls_825079/Safety-Internship-Program---New-Jersey-Region-2026---2027_JR17222) |
 | Undergrad Intern – R&D Local Safety Officer (Summer 2027) | amgen | United States - Remote |  | 2026-11-25 | [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/United-States---Remote/Undergrad-Intern---R-D-Local-Safety-Officer--Summer-2027-_R-261779) |
-| Medicaid Strategy & Operations Corporate Internship – Summer 2027 (Undergraduat... | CVS Health | CT - Hartford |  | 2026-11-25 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CT---Hartford/Medicaid-Strategy---Operations-Corporate-Internship---Summer-2027--Undergraduate-_R1052344) |
-| Internship - Summer 2027 | TimmonsGroup1 | Richmond, VA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/TimmonsGroup1/744000163687689) |
-| Universal Studios Hollywood, Technical Services, Mechanical Engineering Interns... | NBCUniversal | Universal City, CALIFORNIA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000163583264) |
-| Universal Studios Hollywood, Food & Beverage, Food Distribution Center Internsh... | NBCUniversal | Universal City, CALIFORNIA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000163600599) |
-| Universal Studios Hollywood, Food & Beverage, Food Quality & Safety Internship... | NBCUniversal | Universal City, CALIFORNIA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000163601600) |
-| AI Engineer Intern (Summer 2027) | Aptima Inc. (All Jobs) | WOBURN, MA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571) |
-| Information Security Specialist Intern (Summer 2027) | Aptima Inc. (All Jobs) | Fairborn, OH |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689594) |
-| Research Engineer Intern, Human-AI Systems (Summer 2027) | Aptima Inc. (All Jobs) | WOBURN, MA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641) |
-| Civil Engineering Intern (Summer 2027) | GeoEngineers, Inc. | Cary, NC |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4447310) |
-| Architectural Student Intern - Summer 2027 | EwingCole, Inc. | Philadelphia, PA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689446) |
-| Summer 2027 Intern-Marketing Operations | Blue Cross Blue Shield of Michigan | Detroit, MI, United States |  | 2026-11-24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15206) |
-| Summer 2027 Intern-Business Performance | Blue Cross Blue Shield of Michigan | Detroit, MI, United States |  | 2026-11-24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14911) |
-| 2027 Environmental Health and Safety Intern - Covington, GA | Sherwin-Williams | Covington, GA, United States |  | 2026-11-24 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625214) |
-| Accounting Intern (2027 Internship Program) | DTCC | Tampa, FL, United States |  | 2026-11-24 | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214471) |
-| Software Engineer Intern - Summer 2027 | bandwidth | Raleigh, NC |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414426) |
-| Software Engineer Intern - Summer 2027 | bandwidth | Raleigh, NC |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414440) |
-| Design Verification, Intern Summer 2027 | lightmatter | Boston, MA |  | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) |
-| Design Verification, Intern Summer 2027 | lightmatter | Mountain View, CA |  | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
 <!-- JOBS_TABLE_END -->
 
 <details>
