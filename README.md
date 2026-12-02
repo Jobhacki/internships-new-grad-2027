@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>11,364</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>11,290</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 12:18 UTC</sub>
+<sub>Snapshot 2026-12-02 16:19 UTC</sub>
 
 </div>
 
@@ -50,11 +50,15 @@ Looking for internships or new grad roles while studying or after graduation? Th
 
 ## Open jobs
 
-**11,364 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 12:18 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
+**11,290 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 16:19 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| 2027 Internship, Spring - Data Analytics & CRM | RedBull | Harrison, NJ, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164823832) |
+| Build Team Intern (Winter/Spring 2027) | Formlabs | Somerville, MA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8437911) |
+| Spring and Summer 2027 Internships | current-advisors | Ithaca, NY | $20-28/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/current-advisors/13c59ad7-8e3c-45b0-b7b6-88c2711d9757) |
+| 2027 Clinical Pharmacology Intern (PhD) | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017185270) |
 | Engineering Intern Summer 2027 - HSC | Howmet Aerospace | Hampton, VA, United States |  | 2026-12-02 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120814) |
 | 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017174936) |
 | 2027 AIMS BioARD Intern | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017174976) |
@@ -95,10 +99,8 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | E-commerce Strategy Internship- Spring 2027 | jomboymedia | New York, New York, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/jomboymedia/jobs/4528678009) |
 | Legal Intern - Summer 2027 | INFICON2 | East Syracuse, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/INFICON2/744000164557470) |
 | Data Platform Engineer Intern - Summer 2027 | bandwidth | Raleigh, NC |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) |
-| 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern | AbbVie | North Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017154430) |
 | Summer 2027: Finance Intern | Amplify | Remote - United States | $25-35/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853) |
 | Florida Panthers 2027 Summer Internship Program | thefloridapanthers | Sunrise, FL 33323 |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/thefloridapanthers/jobs/4732838006) |
-| PhD Data Scientist Intern (Summer 2027) | Zoox | Foster City, CA |  | 2026-11-30 | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) |
 | Stage hiver 2027- Environnement / 2027 Winter Internship - Environment (Mirabel... | Textron | Quebec, CA, US |  | 2026-11-30 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346496&lang=en) |
 | Advanced Manufacturing Engineering Co-op - Spring 2027 | Emerson Electric | Elyria, OH, United States |  | 2026-11-30 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014747) |
 | Civil Engineering Intern - Water (Summer 2027) | Stantec | Phoenix, AZ, United States |  | 2026-11-30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008990) |
@@ -197,14 +199,12 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | 2027 Summer Internship (Event Operations - WCF Events) | Windy City Fieldhouse | Chicago, IL |  | 2026-11-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4685527) |
 | Sensor Hardware Test and Validation Co-op (Spring 2027) | LineVision, Inc. | Boston, MA |  | 2026-11-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4686427) |
 | Grid Data Operations Analyst Co-op (Spring 2027) | LineVision, Inc. | Boston, MA |  | 2026-11-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4686445) |
-| Summer 2027 Marketing Intern | ADP employer 38874c24 | Raleigh, Raleigh, NC, US |  | 2026-11-23 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=38874c24-8135-4e39-8ee5-283322cb54a0&ccId=19000101_000001&jobId=567184&lang=en_US&source=CC2) |
 | Spring 2027 Human Resources Intern | onsemi | Scottsdale, AZ, United States |  | 2026-11-23 | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507300) |
 | 2027 Quality Intern - Wheeling, IL | Sherwin-Williams | Wheeling, IL, United States |  | 2026-11-23 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625418) |
 | Engineering Intern - DC Power Systems (Summer 2027) | Vertiv | Lorain, OH, United States |  | 2026-11-23 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286643) |
 | Maritime Summer 2027 Intern | DNV | Houston, TX, United States |  | 2026-11-23 | [Apply](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8094) |
 | Intern, IT Help Desk Level 3, Summer 2027 | lucidmotors | Casa Grande, AZ |  | 2026-11-23 | [Apply](https://lucidmotors.com/careers/search/5290780007?gh_jid=5290780007) |
 | Intern, Automotive Interior Design, Summer 2027 | lucidmotors | Newark, CA |  | 2026-11-23 | [Apply](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007) |
-| Campus Recruiting Intern (Winter/Spring 2027) | formlabs | Somerville, MA |  | 2026-11-23 | [Apply](https://careers.formlabs.com/job/8413030/apply/?gh_jid=8413030) |
 <!-- JOBS_TABLE_END -->
 
 <details>
