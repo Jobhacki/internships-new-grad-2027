@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>11,433</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>11,459</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 16:18 UTC</sub>
+<sub>Snapshot 2026-12-03 20:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,21 @@ Looking for internships or new grad roles while studying or after graduation? Th
 
 ## Open jobs
 
-**11,433 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 16:18 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
+**11,459 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 20:18 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| B2B Copywriting Intern, Spring 2027 | powerdigitalmarketing | Remote - United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5316103007) |
+| Data Infrastructure Intern, Spring 2027 | Mill | San Bruno, California |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005) |
+| Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | Western Digital | Fremont, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000165094193) |
+| Summer 2027 Intern - Electroplating & Thin-Film Materials (HAMR) | Western Digital | San Jose, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000165115080) |
+| Human Resources Intern (Summer 2027) | Mission Critical Group | Caldwell, Idaho, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017220006) |
+| Engineering Intern (Summer 2027) | Mission Critical Group | Caldwell, Idaho, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017220066) |
+| Civil Engineering Intern - 2027 | KPFFConsultingEngineers | Portland, OR, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017223156) |
+| Capco Summer Internship Program - Sales - CHI 2027 | capco | US - Chicago |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/capco/jobs/8412194) |
+| Regional Events Intern (Summer 2027) | arco | Raleigh, NC, US; United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/arco/jobs/4532427009) |
+| 2027 Agentic AI Intern (PhD) | AbbVie | Cambridge, MA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017228406) |
 | Pre-Investments Technology - Summer 2027 Intern | icapitalnetwork | New York, New York, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002) |
 | Continuous Improvement Intern (Summer 2027) | Mission Critical Group | Caldwell, Idaho, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017219936) |
 | Electrical Engineer Intern (Summer 2027) | podium-automation | New York City | $30-35/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/podium-automation/3350ce06-fbc8-41ad-9d72-06ee67929e0b) |
@@ -62,7 +72,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Software Engineer Intern (Summer 2027) | podium-automation | New York City |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8) |
 | 2027 Structural Engineer Summer Internship - Seniors and MS Students | KPFFConsultingEngineers | Los Angeles, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206026) |
 | 2027 Structural Engineer Summer Internship - Seniors and MS Students | KPFFConsultingEngineers | Irvine, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206076) |
-| 2027 Structural Engineer Summer Internship - Current Juniors | KPFFConsultingEngineers | Los Angeles, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206126) |
 | Software Engineering Intern - Connected Systems (May/June - December 2027) | rivianvw.tech | Irvine, California | $40-51/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6) |
 | Software Engineering Intern - Vehicle Controls (May/June - December 2027) | rivianvw.tech | Irvine, California | $40-51/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) |
 | Summer 2027 Legal Intern | D.R. Horton | Arlington, TX, US |  | 2026-12-02 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2606006&lang=en) |
@@ -76,6 +85,9 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Bridge Engineering Intern, Summer 2027 | Michael Baker International | Baltimore, MD, United States |  | 2026-12-02 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310254) |
 | Revenue Operations Internship (Winter 2027) - Chicago | Teamtailor | Chicago, United States |  | 2026-12-02 | [Apply](https://career.teamtailor.com/jobs/8833785-revenue-operations-internship-winter-2027-chicago) |
 | Software Engineer Intern, Summer 2027 | gofundme | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
+| Spring 2027 Research Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/66e687c3-3d1b-4164-bf48-0c6a69c80b98) |
+| Spring 2027 Digital Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/c7264d81-a636-41a6-8822-2fdbf1738ecf) |
+| Spring 2027 Compliance Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/7a7dffa8-4641-4344-b22e-0720310c9dcb) |
 | 2027 Summer Intern, AI Wireless Research | samsungresearchamericainternship | Berkeley Heights, New Jersey, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) |
 | Information Services Intern - Summer 2027 | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164900516) |
 | Machine Learning Engineer Intern, Summer 2027 | gofundme | San Francisco, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) |
@@ -88,12 +100,9 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Intern/Co-op - GIS (Summer 2027) | langanengineeringandenvironmentalservicesllc | Charlotte, NC |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
 | Intern/Co-op - GIS (Summer 2027) | langanengineeringandenvironmentalservicesllc | Philadelphia, PA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
 | Intern/Co-op - GIS (Summer 2027) | langanengineeringandenvironmentalservicesllc | Denver, Colorado, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
-| 2027 Summer Internship - Human Resources | Mission Critical Group | Belle Chasse, Louisiana, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017192676) |
-| 2027 Summer Internship - Quality | Mission Critical Group | Belle Chasse, Louisiana, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017192776) |
 | Print Production Intern (Summer 2027) | formlabs | Somerville, MA |  | 2026-12-02 | [Apply](https://careers.formlabs.com/job/8399923/apply/?gh_jid=8399923) |
 | Quantum Hardware Summer 2027 Internship Program | Sygaldry Technologies | Ann Arbor |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7) |
 | 2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017189496) |
-| 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017196926) |
 | 2027 Internship, Spring - Data Analytics & CRM | RedBull | Harrison, NJ, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164823832) |
 | Build Team Intern (Winter/Spring 2027) | Formlabs | Somerville, MA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8437911) |
 | Spring and Summer 2027 Internships | current-advisors | Ithaca, NY | $20-28/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/current-advisors/13c59ad7-8e3c-45b0-b7b6-88c2711d9757) |
@@ -171,7 +180,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Quality Engineer Intern Summer 2027 | Howmet Aerospace | Rochester, NY, United States |  | 2026-11-25 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120690) |
 | News Intern (Spring 2027) | Sinclair | South Bend, IN, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17696) |
 | News Intern - Spring 2027 | Sinclair | Johnstown, PA, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17686) |
-| 2027 Summer Internship - Frontline Marketing Intern | duetti | New York, NY |  | 2026-11-25 | [Apply](https://jobs.lever.co/duetti/aa8990f5-37e5-4ccf-bbfa-e18427c881b8) |
 | Summer 2027 Positioning Systems Internship | pacificfusion | San Leandro, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4522155009) |
 | Software Engineering Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) |
 | Security and Compliance Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418229?gh_jid=8418229) |
@@ -193,18 +201,10 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Research Engineer Intern, Human-AI Systems (Summer 2027) | Aptima Inc. (All Jobs) | WOBURN, MA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641) |
 | Civil Engineering Intern (Summer 2027) | GeoEngineers, Inc. | Cary, NC |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4447310) |
 | Architectural Student Intern - Summer 2027 | EwingCole, Inc. | Philadelphia, PA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689446) |
-| Summer 2027 Internship - Logistics & Distribution | Bell & Evans | Fredericksburg, PA, US |  | 2026-11-24 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc043f0c-d219-42e0-b26f-21659ab74e5f&ccId=19000101_000001&jobId=580003&lang=en_US&source=CC2) |
-| Summer 2027 Internship - Transportation | Bell & Evans | Fredericksburg, PA, US |  | 2026-11-24 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bc043f0c-d219-42e0-b26f-21659ab74e5f&ccId=19000101_000001&jobId=580006&lang=en_US&source=CC2) |
 | Summer 2027 Intern-Marketing Operations | Blue Cross Blue Shield of Michigan | Detroit, MI, United States |  | 2026-11-24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15206) |
 | Summer 2027 Intern-Business Performance | Blue Cross Blue Shield of Michigan | Detroit, MI, United States |  | 2026-11-24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14911) |
 | 2027 Environmental Health and Safety Intern - Covington, GA | Sherwin-Williams | Covington, GA, United States |  | 2026-11-24 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625214) |
 | Accounting Intern (2027 Internship Program) | DTCC | Tampa, FL, United States |  | 2026-11-24 | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214471) |
-| Software Engineer Intern - Summer 2027 | bandwidth | Raleigh, NC |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414426) |
-| Software Engineer Intern - Summer 2027 | bandwidth | Raleigh, NC |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414440) |
-| Design Verification, Intern Summer 2027 | lightmatter | Boston, MA |  | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) |
-| Design Verification, Intern Summer 2027 | lightmatter | Mountain View, CA |  | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
-| Field Test Operations Intern (January 2027 Start) | gitai | Los Angeles, California, United States |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/gitai/jobs/5494154008) |
-| Project Management - Internship 2027 | Turner & Townsend | San Francisco, California, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000163553890) |
 <!-- JOBS_TABLE_END -->
 
 <details>
