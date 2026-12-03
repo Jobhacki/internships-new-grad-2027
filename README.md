@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>11,504</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>11,441</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 08:19 UTC</sub>
+<sub>Snapshot 2026-12-03 12:19 UTC</sub>
 
 </div>
 
@@ -50,7 +50,7 @@ Looking for internships or new grad roles while studying or after graduation? Th
 
 ## Open jobs
 
-**11,504 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 08:19 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
+**11,441 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 12:19 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
@@ -60,6 +60,15 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | 2027 Structural Engineer Summer Internship - Current Juniors | KPFFConsultingEngineers | Los Angeles, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206126) |
 | Software Engineering Intern - Connected Systems (May/June - December 2027) | rivianvw.tech | Irvine, California | $40-51/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6) |
 | Software Engineering Intern - Vehicle Controls (May/June - December 2027) | rivianvw.tech | Irvine, California | $40-51/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) |
+| Summer 2027 Legal Intern | D.R. Horton | Arlington, TX, US |  | 2026-12-02 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2606006&lang=en) |
+| Civil Engineering Intern/Co-op - Transportation (Summer 2027) | Stantec | Mechanicsburg, PA, United States |  | 2026-12-02 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009156) |
+| Marketing Intern – Water (Summer 2027) | Stantec | Boise, ID, United States |  | 2026-12-02 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009129) |
+| Civil Engineering Intern - Community Development (Summer 2027) | Stantec | Honolulu, HI, United States |  | 2026-12-02 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
+| Electrical Engineering (Substation) Intern - Spring/Summer 2027 | WSP | Hailey, ID, United States |  | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100502) |
+| Electrical Engineering (Substation) Intern - Summer 2027 | WSP | Hailey, ID, United States |  | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100501) |
+| Structural Engineering Intern - Summer 2027 | WSP | Arlington, VA, United States |  | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99759) |
+| Summer 2027 Corporate Internship | Tradeweb | New York, NY, United States |  | 2026-12-02 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301909) |
+| Bridge Engineering Intern, Summer 2027 | Michael Baker International | Baltimore, MD, United States |  | 2026-12-02 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310254) |
 | Revenue Operations Internship (Winter 2027) - Chicago | Teamtailor | Chicago, United States |  | 2026-12-02 | [Apply](https://career.teamtailor.com/jobs/8833785-revenue-operations-internship-winter-2027-chicago) |
 | Software Engineer Intern, Summer 2027 | gofundme | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
 | 2027 Summer Intern, AI Wireless Research | samsungresearchamericainternship | Berkeley Heights, New Jersey, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) |
@@ -87,7 +96,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Applications Engineering Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11313) |
 | Supply Chain Commodity Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11312) |
 | Supply Chain Commodity Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11314) |
-| Electrical Engineering (Substation) Intern - Spring 2027 | WSP | Fort Worth, TX, United States |  | 2026-12-01 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100052) |
 | 2027 Summer Intern - Operational Performance and Projects | Blue Cross Blue Shield of Michigan | Detroit, MI, United States |  | 2026-12-01 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15161) |
 | 2027 Summer Internship - Engineer in NC | Costa Farms - Come Grow With Us! | Leicester, NC |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690210) |
 | System Software / Embedded Intern, Summer 2027 | tensordyne | Sunnyvale |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/tensordyne/jobs/8967812002) |
@@ -109,6 +117,7 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Atmospheric, Earth, & Energy Graduate Intern - Summer 2027 | LLNL | Livermore, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017161647) |
 | Atmospheric, Earth & Energy Undergraduate Intern - Summer 2027 | LLNL | Livermore, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017161656) |
 | 2027 Optical Engineer Intern | Anduril Industries | Boulder, Colorado, United States; Waltham, Massachusetts, United Stat... |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
+| Boeing Summer 2027 Internship Program (Paid) – Information Digital Technology &... | boeing | 17 Locations |  | 2026-12-01 | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/intern/job/USA---Everett-WA/Boeing-Summer-2027-Internship-Program--Paid----Information-Digital-Technology---Security--IDT-S-_JR2026520791) |
 | Summer 2027 Sony Music Nashville Media Internship, Nashville, TN - Onsite | sonymusicentertainment | United States, Tennessee, Nashville |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966028002) |
 | Summer 2027 Sony Music Nashville Marketing & Digital Internship, Nashville, TN... | sonymusicentertainment | United States, Tennessee, Nashville |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966020002) |
 | Summer 2027 Provident Entertainment Marketing Internship, Nashville, TN - Onsite | sonymusicentertainment | United States, Tennessee, Nashville |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966017002) |
@@ -121,12 +130,9 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Data Platform Engineer Intern - Summer 2027 | bandwidth | Raleigh, NC |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) |
 | Summer 2027: Finance Intern | Amplify | Remote - United States | $25-35/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853) |
 | Florida Panthers 2027 Summer Internship Program | thefloridapanthers | Sunrise, FL 33323 |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/thefloridapanthers/jobs/4732838006) |
-| PhD Data Scientist Intern (Summer 2027) | Zoox | Foster City, CA |  | 2026-11-30 | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) |
 | Stage hiver 2027- Environnement / 2027 Winter Internship - Environment (Mirabel... | Textron | Quebec, CA, US |  | 2026-11-30 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346496&lang=en) |
 | Advanced Manufacturing Engineering Co-op - Spring 2027 | Emerson Electric | Elyria, OH, United States |  | 2026-11-30 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014747) |
-| Civil Engineering Intern - Water (Summer 2027) | Stantec | Phoenix, AZ, United States |  | 2026-11-30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008990) |
 | Engineering Intern Summer 2027 | Howmet Aerospace | Rochester, NY, United States |  | 2026-11-30 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120658) |
-| Civil Engineering Intern - Summer 2027 | WSP | Irvine, CA, United States |  | 2026-11-30 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96186) |
 | Construction Internship Summer 2027 | Hoar | Nashville, TN, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/hoar/job/o9L9Bfwo) |
 | Software Engineer Intern - Summer 2027 | Uber Freight | Chicago, IL 60607, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) |
 | Sales Development Rep Intern (Summer 2027) | Uber Freight | Chicago, IL 60607, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443920008) |
@@ -160,10 +166,7 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Marketing Intern - Summer 2027 | vital-lyfe | Los Angeles - Greater Area | $26-30/hr | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/a3cb1fe6-d67b-4742-a7c1-a416eb021003) |
 | Software Engineer, Core Systems (New Grad, 2027) | Scout AI | Sunnyvale, CA | $135k-190k/yr | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897) |
 | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) | Scout AI | Sunnyvale, CA | $135k-190k/yr | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) |
-| Mechanical Engineering Intern - Buildings (Summer 2027) | Stantec | Seattle, WA, United States |  | 2026-11-25 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009026) |
-| Electrical Engineering Intern - Buildings (Summer 2027) | Stantec | Seattle, WA, United States |  | 2026-11-25 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009024) |
 | Quality Engineer Intern Summer 2027 | Howmet Aerospace | Rochester, NY, United States |  | 2026-11-25 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120690) |
-| Bridge Inspection Intern- Summer 2027 | WSP | Baltimore, MD, United States |  | 2026-11-25 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99738) |
 | News Intern (Spring 2027) | Sinclair | South Bend, IN, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17696) |
 | News Intern - Spring 2027 | Sinclair | Johnstown, PA, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17686) |
 | Summer 2027 Positioning Systems Internship | pacificfusion | San Leandro, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4522155009) |
@@ -202,9 +205,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | New Grad 2027 - Mission Reliability Engineer I | Relativity Space | Long Beach, California, United States |  | 2026-11-24 | [Apply](https://boards.greenhouse.io/relativity/jobs/8960854002?gh_jid=8960854002) |
 | New Grad 2027 - Certification Engineer I | Relativity Space | Long Beach, California, United States |  | 2026-11-24 | [Apply](https://boards.greenhouse.io/relativity/jobs/8960850002?gh_jid=8960850002) |
 | Software Engineer, Test Automation Internship (Summer 2027) | apex-technology-inc | Los Angeles | $45/hr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d) |
-| Emerging Talent - Industrial Engineering Intern Summer 2027 | senrasystems | Cypress, California, United States |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/senrasystems/jobs/5492275008) |
-| Product Management Intern (MSP), Winter 2027 | rubrik | Palo Alto, CA |  | 2026-11-24 | [Apply](https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766) |
-| Summer 2027 Inventory, Facility, and Logistics Internship | pacificfusion | Los Lunas, NM |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4517332009) |
 <!-- JOBS_TABLE_END -->
 
 <details>
