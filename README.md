@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-internships-new-grad-2027-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-internships-new-grad-2027-light.svg"><img alt="Internships and new-grad jobs: JobHacki job list, last updated on Dec 2, 2026" src="assets/dist/hero-internships-new-grad-2027-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-internships-new-grad-2027-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-internships-new-grad-2027-light.svg"><img alt="Internships and new-grad jobs: JobHacki job list, last updated on Dec 3, 2026" src="assets/dist/hero-internships-new-grad-2027-dark.svg" width="100%"></picture>
 
 <a href="#open-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/btn-primary-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/btn-primary-light.svg"><img alt="See the jobs" src="assets/dist/btn-primary-dark.svg" width="340"></picture></a>
 
@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>11,286</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>11,445</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 20:18 UTC</sub>
+<sub>Snapshot 2026-12-03 00:19 UTC</sub>
 
 </div>
 
@@ -28,7 +28,7 @@
 
 **Hi, I'm Sophia, JobHacki's AI assistant. Pick a list, inspect a role, and follow its employer link.**
 
-Looking for internships or new grad roles while studying or after graduation? This list is a fresh slice of jobs taken from employers' own hiring systems, last updated on Dec 2, 2026.
+Looking for internships or new grad roles while studying or after graduation? This list is a fresh slice of jobs taken from employers' own hiring systems, last updated on Dec 3, 2026.
 
 [Back to all 12 lists](https://github.com/Jobhacki/jobs)
 
@@ -50,11 +50,18 @@ Looking for internships or new grad roles while studying or after graduation? Th
 
 ## Open jobs
 
-**11,286 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 20:18 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
+**11,445 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 00:19 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| 2027 Summer Intern, AI Wireless Research | samsungresearchamericainternship | Berkeley Heights, New Jersey, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) |
+| Information Services Intern - Summer 2027 | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164900516) |
+| Machine Learning Engineer Intern, Summer 2027 | gofundme | San Francisco, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) |
+| 2027 June Co-op - Electrical Engineering, Hardware Test - 6382 | Shield AI | Seattle, WA, US | $35-65/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef) |
+| Data Engineering Intern - AI & Analytics (May/June - December 2027) | rivianvw.tech | Palo Alto, California | $40-51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) |
+| Software Engineering Intern - Applications (May/June - December 2027) | rivianvw.tech | Irvine, California | $40-51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) |
+| 2027 Genomic Medicine Intern (PhD) | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017201316) |
 | Data Science Internship - Spring 2027 | prizepicks | Atlanta, GA preferred, Remote |  | 2026-12-02 | [Apply](https://prizepicks.com/position?gh_jid=8209421003) |
 | Law & Compliance Intern – Summer 2027 | nationallifeinsurancecompany | Addison, TX; Montpelier, VT |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4521767009) |
 | Spring 2027 3D Modeling/Drafting Co-op | Wabtec | Erie, PA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Wabtec/3743990017190056) |
@@ -67,12 +74,10 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Quantum Hardware Summer 2027 Internship Program | Sygaldry Technologies | Ann Arbor |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7) |
 | 2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017189496) |
 | 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017196926) |
-| 2027 AIMS Biologics Analytical Research & Development Intern | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017196804) |
 | 2027 Internship, Spring - Data Analytics & CRM | RedBull | Harrison, NJ, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164823832) |
 | Build Team Intern (Winter/Spring 2027) | Formlabs | Somerville, MA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/formlabsinternships/jobs/8437911) |
 | Spring and Summer 2027 Internships | current-advisors | Ithaca, NY | $20-28/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/current-advisors/13c59ad7-8e3c-45b0-b7b6-88c2711d9757) |
 | Engineering Intern Summer 2027 - HSC | Howmet Aerospace | Hampton, VA, United States |  | 2026-12-02 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120814) |
-| 2027 College Summer Internship Program | Prestage | Clinton, North Carolina, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/CA7CF42C35) |
 | Applications Engineering Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11313) |
 | Supply Chain Commodity Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11312) |
 | Supply Chain Commodity Intern (Summer 2027) | Ralliant | Beaverton, OR, United States |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11314) |
@@ -156,6 +161,7 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Bridge Inspection Intern- Summer 2027 | WSP | Baltimore, MD, United States |  | 2026-11-25 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99738) |
 | News Intern (Spring 2027) | Sinclair | South Bend, IN, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17696) |
 | News Intern - Spring 2027 | Sinclair | Johnstown, PA, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17686) |
+| 2027 Summer Internship - Frontline Marketing Intern | duetti | New York, NY |  | 2026-11-25 | [Apply](https://jobs.lever.co/duetti/aa8990f5-37e5-4ccf-bbfa-e18427c881b8) |
 | Summer 2027 Positioning Systems Internship | pacificfusion | San Leandro, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4522155009) |
 | Software Engineering Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) |
 | Security and Compliance Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418229?gh_jid=8418229) |
@@ -198,13 +204,7 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | 2027 Internship, Spring - Academy Strength & Conditioning | RedBull | Morristown, NJ, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163504069) |
 | Forensic Accounting Internship - Summer 2027 | J.S. Held | New York, NY, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/JSHeldLLC/744000163529799) |
 | eCommerce Amazon Intern - Spring 2027 | goldenhippo | Remote |  | 2026-11-24 | [Apply](https://www.golden-careers.com/jobs/4757504005?gh_jid=4757504005) |
-| Social & Community Intern, Summer 2027 | gofundme | San Francisco, CA |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380150) |
 | Summer 2027 Legal Intern | divergent | Torrance, California, United States |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5376576008) |
-| 2027 Summer Intern - Mechanical Engineering - 6436 | Shield AI | Dallas, TX, US | $35-75/hr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/shield/d5931c9e-b020-46f1-9344-9ea17768fad8) |
-| Summer Internship 2027 | Circle Logistics | Fort Wayne, IN, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/CircleLogistics1/3743990017069146) |
-| SI and Annuities - Summer 2027 Intern | icapitalnetwork | New York, New York, United States |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002) |
-| Summer 2027 Internship - Product Management Intern, Card Tech | fanaticscollectibles | New York, NY, United States |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009) |
-| On Site Spring 2027 Intern: R&D | Ferno Washington Inc | Wilmington, OH |  | 2026-11-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2115044) |
 <!-- JOBS_TABLE_END -->
 
 <details>
