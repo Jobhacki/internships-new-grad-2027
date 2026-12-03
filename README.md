@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>11,445</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>11,530</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 00:19 UTC</sub>
+<sub>Snapshot 2026-12-03 04:19 UTC</sub>
 
 </div>
 
@@ -50,17 +50,25 @@ Looking for internships or new grad roles while studying or after graduation? Th
 
 ## Open jobs
 
-**11,445 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 00:19 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
+**11,530 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 04:19 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| 2027 Structural Engineer Summer Internship - Seniors and MS Students | KPFFConsultingEngineers | Los Angeles, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206026) |
+| 2027 Structural Engineer Summer Internship - Seniors and MS Students | KPFFConsultingEngineers | Irvine, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206076) |
+| 2027 Structural Engineer Summer Internship - Current Juniors | KPFFConsultingEngineers | Los Angeles, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206126) |
+| Software Engineering Intern - Connected Systems (May/June - December 2027) | rivianvw.tech | Irvine, California | $40-51/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6) |
+| Software Engineering Intern - Vehicle Controls (May/June - December 2027) | rivianvw.tech | Irvine, California | $40-51/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) |
+| Software Engineer Intern, Summer 2027 | gofundme | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
+| Spring 2027 Research Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/66e687c3-3d1b-4164-bf48-0c6a69c80b98) |
+| Spring 2027 Digital Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/c7264d81-a636-41a6-8822-2fdbf1738ecf) |
+| Spring 2027 Compliance Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/7a7dffa8-4641-4344-b22e-0720310c9dcb) |
 | 2027 Summer Intern, AI Wireless Research | samsungresearchamericainternship | Berkeley Heights, New Jersey, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) |
 | Information Services Intern - Summer 2027 | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164900516) |
 | Machine Learning Engineer Intern, Summer 2027 | gofundme | San Francisco, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) |
 | 2027 June Co-op - Electrical Engineering, Hardware Test - 6382 | Shield AI | Seattle, WA, US | $35-65/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef) |
 | Data Engineering Intern - AI & Analytics (May/June - December 2027) | rivianvw.tech | Palo Alto, California | $40-51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) |
-| Software Engineering Intern - Applications (May/June - December 2027) | rivianvw.tech | Irvine, California | $40-51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) |
 | 2027 Genomic Medicine Intern (PhD) | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017201316) |
 | Data Science Internship - Spring 2027 | prizepicks | Atlanta, GA preferred, Remote |  | 2026-12-02 | [Apply](https://prizepicks.com/position?gh_jid=8209421003) |
 | Law & Compliance Intern – Summer 2027 | nationallifeinsurancecompany | Addison, TX; Montpelier, VT |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4521767009) |
@@ -92,17 +100,17 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Copywriter Intern - Spring 2027 | goldenhippo | Remote |  | 2026-12-01 | [Apply](https://www.golden-careers.com/jobs/4759796005?gh_jid=4759796005) |
 | Business Systems Engineer Intern (Summer 2027) | formlabs | Somerville, MA |  | 2026-12-01 | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) |
 | Software Engineer, Agent Harnessing (New Grad, 2027) | Scout AI | Sunnyvale, CA | $135k-190k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e) |
+| 2027 Summer Intern Private Wealth Management Multi-Manager Investment Platform... | cibc | Boston, MA |  | 2026-12-01 | [Apply](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management--Multi-Manager-Investment-Platform--MMIP---Boston_2620143) |
+| 2027 Summer Intern Private Wealth Management Client Services Boston | cibc | Boston, MA |  | 2026-12-01 | [Apply](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Boston-MA/XMLNAME-2027-Summer-Intern--Private-Wealth-Management-Client-Services-Boston_2620153) |
 | Spring 2027: HR Operations & AI Intern | sharkninjaoperatingllc | Needham, MA, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006) |
 | Emerging Talent - Supply Chain Operations Intern 2027 | senrasystems | Cypress, California, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/senrasystems/jobs/5498008008) |
 | Software Engineer Intern (2027 Summer U.S.) | moloco | Menlo Park, California, United States; Seattle, Washington, United St... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
 | Machine Learning Engineer Intern (2027 Summer U.S.) | moloco | Menlo Park, California, United States; Seattle, Washington, United St... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 | Intern, IT Infrastructure, Summer 2027 | lucidmotors | Newark, CA |  | 2026-12-01 | [Apply](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
 | Tax Intern - Summer 2027 | RR Donnelley | Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000164601602) |
-| 2027 Data Center Finance Intern - NYC | galaxydigitalservices | New York |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6275578004) |
 | 2027 Summer Internship - Electrical Engineering | Mission Critical Group | Belle Chasse, Louisiana, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017164956) |
 | Atmospheric, Earth, & Energy Graduate Intern - Summer 2027 | LLNL | Livermore, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017161647) |
 | Atmospheric, Earth & Energy Undergraduate Intern - Summer 2027 | LLNL | Livermore, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017161656) |
-| Technical Program Management Intern (Summer 2027) | rivianvw.tech | Palo Alto, California | $38-51/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa) |
 | 2027 Optical Engineer Intern | Anduril Industries | Boulder, Colorado, United States; Waltham, Massachusetts, United Stat... |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
 | Summer 2027 Sony Music Nashville Media Internship, Nashville, TN - Onsite | sonymusicentertainment | United States, Tennessee, Nashville |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966028002) |
 | Summer 2027 Sony Music Nashville Marketing & Digital Internship, Nashville, TN... | sonymusicentertainment | United States, Tennessee, Nashville |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966020002) |
@@ -125,7 +133,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Software Engineer Intern - Summer 2027 | Uber Freight | Chicago, IL 60607, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) |
 | Sales Development Rep Intern (Summer 2027) | Uber Freight | Chicago, IL 60607, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443920008) |
 | Decision Science Intern, Summer 2027 | gofundme | San Francisco, CA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
-| Corporate Affairs Intern, Summer 2027 | gofundme | San Francisco, CA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380023) |
 | Survey Internship (Summer 2027) | woolpert | Boston, MA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426161009) |
 | TM Operations Intern - Summer 2027 | Uber Freight | Exton, PA 19341, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5497041008) |
 | 2027 Performance Internship (Educational) - Reign FC | seattlesoundersfc | Tukwila, WA |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/seattlesoundersfc/jobs/4759292005) |
@@ -161,7 +168,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Bridge Inspection Intern- Summer 2027 | WSP | Baltimore, MD, United States |  | 2026-11-25 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99738) |
 | News Intern (Spring 2027) | Sinclair | South Bend, IN, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17696) |
 | News Intern - Spring 2027 | Sinclair | Johnstown, PA, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17686) |
-| 2027 Summer Internship - Frontline Marketing Intern | duetti | New York, NY |  | 2026-11-25 | [Apply](https://jobs.lever.co/duetti/aa8990f5-37e5-4ccf-bbfa-e18427c881b8) |
 | Summer 2027 Positioning Systems Internship | pacificfusion | San Leandro, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4522155009) |
 | Software Engineering Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) |
 | Security and Compliance Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418229?gh_jid=8418229) |
@@ -197,14 +203,8 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | New Grad 2027 - NDE Engineer I | Relativity Space | Long Beach, California, United States |  | 2026-11-24 | [Apply](https://boards.greenhouse.io/relativity/jobs/8960741002?gh_jid=8960741002) |
 | New Grad 2027 - Mission Reliability Engineer I | Relativity Space | Long Beach, California, United States |  | 2026-11-24 | [Apply](https://boards.greenhouse.io/relativity/jobs/8960854002?gh_jid=8960854002) |
 | New Grad 2027 - Certification Engineer I | Relativity Space | Long Beach, California, United States |  | 2026-11-24 | [Apply](https://boards.greenhouse.io/relativity/jobs/8960850002?gh_jid=8960850002) |
+| KIP Spring 2027 - Public Policy Intern - Virginia Institute for Public Policy | standtogether | Virginia |  | 2026-11-24 | [Apply](https://jobs.lever.co/standtogether/725c93fe-7812-4da6-8053-749369c1c5eb) |
 | Software Engineer, Test Automation Internship (Summer 2027) | apex-technology-inc | Los Angeles | $45/hr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d) |
-| Emerging Talent - Industrial Engineering Intern Summer 2027 | senrasystems | Cypress, California, United States |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/senrasystems/jobs/5492275008) |
-| Product Management Intern (MSP), Winter 2027 | rubrik | Palo Alto, CA |  | 2026-11-24 | [Apply](https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766) |
-| Summer 2027 Inventory, Facility, and Logistics Internship | pacificfusion | Los Lunas, NM |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4517332009) |
-| 2027 Internship, Spring - Academy Strength & Conditioning | RedBull | Morristown, NJ, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163504069) |
-| Forensic Accounting Internship - Summer 2027 | J.S. Held | New York, NY, US |  | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/JSHeldLLC/744000163529799) |
-| eCommerce Amazon Intern - Spring 2027 | goldenhippo | Remote |  | 2026-11-24 | [Apply](https://www.golden-careers.com/jobs/4757504005?gh_jid=4757504005) |
-| Summer 2027 Legal Intern | divergent | Torrance, California, United States |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5376576008) |
 <!-- JOBS_TABLE_END -->
 
 <details>
