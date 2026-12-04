@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-internships-new-grad-2027-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-internships-new-grad-2027-light.svg"><img alt="Internships and new-grad jobs: JobHacki job list, last updated on Dec 3, 2026" src="assets/dist/hero-internships-new-grad-2027-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-internships-new-grad-2027-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-internships-new-grad-2027-light.svg"><img alt="Internships and new-grad jobs: JobHacki job list, last updated on Dec 4, 2026" src="assets/dist/hero-internships-new-grad-2027-dark.svg" width="100%"></picture>
 
 <a href="#open-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/btn-primary-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/btn-primary-light.svg"><img alt="See the jobs" src="assets/dist/btn-primary-dark.svg" width="340"></picture></a>
 
@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>11,459</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>11,588</h3><sub>open internships and new-grad jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 20:18 UTC</sub>
+<sub>Snapshot 2026-12-04 00:19 UTC</sub>
 
 </div>
 
@@ -28,7 +28,7 @@
 
 **Hi, I'm Sophia, JobHacki's AI assistant. Pick a list, inspect a role, and follow its employer link.**
 
-Looking for internships or new grad roles while studying or after graduation? This list is a fresh slice of jobs taken from employers' own hiring systems, last updated on Dec 3, 2026.
+Looking for internships or new grad roles while studying or after graduation? This list is a fresh slice of jobs taken from employers' own hiring systems, last updated on Dec 4, 2026.
 
 [Back to all 12 lists](https://github.com/Jobhacki/jobs)
 
@@ -50,11 +50,16 @@ Looking for internships or new grad roles while studying or after graduation? Th
 
 ## Open jobs
 
-**11,459 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 20:18 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
+**11,588 open internships and new-grad jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 00:19 UTC.** Apply links go to the employer's career page or hiring system. Titles that mention 2027 are listed first.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| 2027 Tax Intern | Hawkins Ash CPAs | Green Bay, WI, US |  | 2026-12-04 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d3104eb7-6509-40e7-83fe-af9bb66e089c&ccId=19000101_000001&jobId=530427&lang=en_US&source=CC2) |
+| Investment banking intern / venture capital intern summer 2027 | First Analysis | Chicago, Illinois, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/E00CB4D5A0) |
+| Summer 2027 Intern - Global Supply Chain & Procurement | Western Digital | San Jose, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000165141479) |
+| Software Engineer Intern - 2027 Summer | sonatype | Atlanta, GA - Hybrid |  | 2026-12-03 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) |
+| Construction Management Internship (Spring & Summer 2027) | american-housing | Austin |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/american-housing/400c5fb1-bfa7-48b5-b127-3a73661ae102) |
 | B2B Copywriting Intern, Spring 2027 | powerdigitalmarketing | Remote - United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5316103007) |
 | Data Infrastructure Intern, Spring 2027 | Mill | San Bruno, California |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005) |
 | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | Western Digital | Fremont, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000165094193) |
@@ -85,9 +90,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Bridge Engineering Intern, Summer 2027 | Michael Baker International | Baltimore, MD, United States |  | 2026-12-02 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310254) |
 | Revenue Operations Internship (Winter 2027) - Chicago | Teamtailor | Chicago, United States |  | 2026-12-02 | [Apply](https://career.teamtailor.com/jobs/8833785-revenue-operations-internship-winter-2027-chicago) |
 | Software Engineer Intern, Summer 2027 | gofundme | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
-| Spring 2027 Research Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/66e687c3-3d1b-4164-bf48-0c6a69c80b98) |
-| Spring 2027 Digital Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/c7264d81-a636-41a6-8822-2fdbf1738ecf) |
-| Spring 2027 Compliance Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/7a7dffa8-4641-4344-b22e-0720310c9dcb) |
 | 2027 Summer Intern, AI Wireless Research | samsungresearchamericainternship | Berkeley Heights, New Jersey, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) |
 | Information Services Intern - Summer 2027 | Northwestern Memorial Healthcare | Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164900516) |
 | Machine Learning Engineer Intern, Summer 2027 | gofundme | San Francisco, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) |
@@ -126,6 +128,7 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Machine Learning Engineer Intern (2027 Summer U.S.) | moloco | Menlo Park, California, United States; Seattle, Washington, United St... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 | Intern, IT Infrastructure, Summer 2027 | lucidmotors | Newark, CA |  | 2026-12-01 | [Apply](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
 | Tax Intern - Summer 2027 | RR Donnelley | Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000164601602) |
+| 2027 Data Center Finance Intern - NYC | galaxydigitalservices | New York |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6275578004) |
 | Atmospheric, Earth, & Energy Graduate Intern - Summer 2027 | LLNL | Livermore, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017161647) |
 | Atmospheric, Earth & Energy Undergraduate Intern - Summer 2027 | LLNL | Livermore, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990017161656) |
 | 2027 Optical Engineer Intern | Anduril Industries | Boulder, Colorado, United States; Waltham, Massachusetts, United Stat... |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
@@ -202,9 +205,6 @@ Looking for internships or new grad roles while studying or after graduation? Th
 | Civil Engineering Intern (Summer 2027) | GeoEngineers, Inc. | Cary, NC |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4447310) |
 | Architectural Student Intern - Summer 2027 | EwingCole, Inc. | Philadelphia, PA |  | 2026-11-24 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689446) |
 | Summer 2027 Intern-Marketing Operations | Blue Cross Blue Shield of Michigan | Detroit, MI, United States |  | 2026-11-24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15206) |
-| Summer 2027 Intern-Business Performance | Blue Cross Blue Shield of Michigan | Detroit, MI, United States |  | 2026-11-24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14911) |
-| 2027 Environmental Health and Safety Intern - Covington, GA | Sherwin-Williams | Covington, GA, United States |  | 2026-11-24 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625214) |
-| Accounting Intern (2027 Internship Program) | DTCC | Tampa, FL, United States |  | 2026-11-24 | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214471) |
 <!-- JOBS_TABLE_END -->
 
 <details>
